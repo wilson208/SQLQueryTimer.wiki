@@ -1,6 +1,4 @@
 # Welcome to the SQL Query Timer wiki!
-
-## Overview
 This is a small widget style application written in C#. The app uses MVVM architecture through the MVVM Light framework.
 The app was built for my own personal use as a generic monitoring tool for me to use against databases my applications use, both in work and at home.
 
